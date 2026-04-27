@@ -1,0 +1,26 @@
+# базы данных sqlite
+*.db
+
+# python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# виртуальное окружение
+venv/
+env/
+ENV/
+
+# ide
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# pytest cache
+.pytest_cache/
+.coverage
+
+# логи
+*.log

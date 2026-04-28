@@ -1,6 +1,6 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
-from main import Base
+from .main import Base
 
 # url тестовой базы данных sqlite
 SQLALCHEMY_DATABASE_URL = "sqlite:///./test_products.db"

@@ -1,5 +1,5 @@
 from fastapi.testclient import TestClient
-from main import app
+from .main import app
 
 client = TestClient(app)
 
@@ -42,6 +42,7 @@ def test_login_invalid_credentials():
 
 # тестирование доступа к защищенным данным без cookie
 def test_protected_data_without_cookie():
-    response = client.get("/protected_data/")
+    fresh_client = TestClient(app)
+    response = fresh_client.get("/protected_data/")
     assert response.status_code == 401
     assert response.json() == {"detail": "Bad cookie"}

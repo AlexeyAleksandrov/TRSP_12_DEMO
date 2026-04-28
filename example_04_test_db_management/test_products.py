@@ -1,7 +1,7 @@
 from fastapi.testclient import TestClient
 import pytest
-from main import app, SessionLocal, Product
-from test_db import init_db, drop_db, TestingSessionLocal
+from .main import app, SessionLocal, Product
+from .test_db import init_db, drop_db, TestingSessionLocal
 
 client = TestClient(app)
 
